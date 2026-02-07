@@ -1,0 +1,587 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        width: 100%;
+        height: 100%;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #dddddd;
+    }
+    .container{
+        width: 80%;
+        height: 80%;
+    }
+
+    .navbar {
+        width: 1280px;
+        height: 80px;
+        background-color: black;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        width: 332px;
+        height: 80px;
+    }
+
+    .logo img {
+        width: 228px;
+        height: 32px;
+        margin: 22px;
+        background-color: white;
+    }
+
+    .menu {
+        width: 745px;
+        height: 80px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 65px;
+    }
+
+    .menu1 a {
+        border-radius: 20px;
+        padding: 8px 16px;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: 500;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        color: #fff;
+    }
+
+    .menu1 .about {
+        background-color: #fff;
+        color: black;
+        padding: 10px 16px;
+    }
+
+    .menu1 a:hover {
+        border: 1px solid #ffffff67;
+        border-radius: 20px;
+    }
+
+    .menu2 a {
+        padding: 28px 16px;
+        margin: 0px;
+        border: 0px;
+        background-color: black;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: 500;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        color: #fff;
+    }
+
+    .menu .start {
+        background-color: #ff90e8;
+        color: black;
+    }
+
+    .menu2 a:hover {
+        background-color: #fff;
+        color: black;
+    }
+
+    .section1 {
+        width: 1058px;
+        height: 776px;
+        padding: 224px 301px;
+        color: #000000;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    .boxes {
+        width: 768px;
+        height: 328px;
+        font-size: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 45px;
+        position: relative;
+    }
+
+    .boxes h1 {
+        width: 674px;
+        height: 96px;
+        font-size: 96px;
+        font-weight: 500;
+        padding-left: 50px;
+        white-space: nowrap;
+    }
+
+    .boxes .para {
+        width: 768px;
+        height: 64px;
+        font-size: 24px;
+        font-weight: 450;
+        text-align: center;
+    }
+
+    .form {
+        width: 588px;
+        height: 64px;
+        margin: 8px 89px 0px;
+        display: flex;
+        gap: 20px;
+        position: relative;
+    }
+
+    .form .search {
+        width: 185px;
+        height: 64px;
+        font-size: 20px;
+        color: aliceblue;
+        background-color: #000000;
+        text-align: center;
+        padding: 20px;
+        border-radius: 5px;
+        white-space: nowrap;
+    }
+
+    .inp {
+        background-color: #242423;
+        width: 386px;
+        height: 64px;
+        margin: 0px 32px 0px 0px;
+        padding: 12px 80px 12px 32px;
+        font-size: 23px;
+        color: #fff;
+        border-radius: 5px;
+        border: none;
+    }
+
+    .inp:focus {
+        border: none;
+        border: 4px solid #ff90e8;
+    }
+
+    .form button {
+        width: 41px;
+        height: 41px;
+        border-radius: 10px;
+        border: none;
+        background-color: #fff;
+        position: absolute;
+        right: 8%;
+        top: 20%;
+    }
+
+    .boxes0 {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .coin5 {
+        width: 130px;
+        height: 130px;
+        position: absolute;
+        top: 400px;
+        right: 1100px;
+    }
+
+    .coin1 {
+        width: 190px;
+        height: 190px;
+        position: absolute;
+        top: 650px;
+        right: 220px;
+    }
+
+    .coin2 {
+        position: absolute;
+        right: 1000px;
+        top: 90px;
+    }
+
+    .coin3 {
+        position: absolute;
+        left: 1000px;
+        top: 90px;
+    }
+
+    .coin4 {
+        width: 130px;
+        height: 130px;
+        position: absolute;
+        top: 400px;
+        left: 1050px;
+    }
+
+    .section2 {
+        width: 1152px;
+        height: 1590px;
+        margin: -80px 53px 0px;
+        padding: 0px 16px;
+    }
+
+    .box1 {
+        width: 1120px;
+        height: 480px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .para1 {
+        width: 724px;
+        height: 480px;
+        padding: 32px;
+        color: #000000;
+        background-color: #ffffff;
+        border-radius: 20px;
+        border: 1px solid black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    }
+
+    .p {
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        gap: 250px;
+    }
+
+    .first {
+        width: 660px;
+        height: 40px;
+        font-size: 36px;
+    }
+
+    .first1 {
+        width: 361px;
+        height: 112px;
+        font-size: 18px;
+    }
+
+    .para1 .img {
+        width: 484px;
+        height: 607px;
+        position: absolute;
+        left: 250px;
+
+    }
+
+    .para2 {
+        width: 363px;
+        height: 480px;
+        padding: 32px;
+        color: #000000;
+        background-color: #ffffff;
+        border-radius: 20px;
+        border: 1px solid black;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+    }
+
+    .second {
+        width: 298px;
+        height: 80px;
+        font-size: 36px;
+        margin: 0px 0px 16px;
+    }
+
+    .second1 {
+        width: 298px;
+        height: 80px;
+        font-size: 18px;
+        margin: 0px 0px 16px;
+    }
+
+    .para2 .img {
+        width: 308px;
+        height: 242px;
+    }
+
+    .box2 {
+        width: 1120px;
+        height: 480px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 45px;
+    }
+
+    .para3 {
+        width: 363px;
+        height: 480px;
+        margin-top: 50px;
+        background-color: #ffffff;
+        color: #000000;
+        padding: 32px;
+        border-radius: 20px;
+        border: #000000 1px solid;
+        display: flex;
+        flex-direction: column;
+        gap: 120px;
+    }
+
+    .a {
+        width: 298px;
+        height: 40px;
+        font-size: 36px;
+    }
+
+    .b {
+        width: 298px;
+        height: 256px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .c {
+        width: 298px;
+        height: 56px;
+        display: flex;
+        gap: 10px;
+    }
+
+    .c p {
+        width: 258px;
+        height: 56px;
+        font-size: 18px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        color: #000000;
+    }
+
+    .c img {
+        width: 24px;
+        height: 28px;
+    }
+
+    .para4 {
+        width: 724px;
+        height: 480px;
+        padding: 32px;
+        margin-top: 70px;
+        border: 1px solid black;
+        border-radius: 20px;
+        background-color: #ffffff;
+        color: #000000;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    }
+
+    .para4 .p {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        gap: 200px;
+    }
+
+    .para4 .first {
+        width: 660px;
+        height: 40px;
+        font-size: 36px;
+    }
+
+    .para4 .first1 {
+        width: 288px;
+        height: 196px;
+        font-size: 18px;
+    }
+
+    .para4 .img {
+        width: 389px;
+        height: 410px;
+        position: absolute;
+        left: 350px;
+
+    }
+
+    .box3 {
+        width: 1120px;
+        height: 566px;
+        margin-top: 70px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .para5 {
+        width: 566px;
+        height: 566px;
+        padding: 56px;
+        border: 1px solid black;
+        border-radius: 20px;
+        background-color: #ffffff;
+        color: #000000;
+        position: relative;
+    }
+
+    .abs {
+        width: 340px;
+        height: 61px;
+        padding: 16px 32px;
+        font-size: 16px;
+        color: #000000;
+        background-color: #ffffff;
+        border-radius: 20px;
+        border: 1px solid black;
+        position: absolute;
+        left: 20px;
+        top: 40px;
+    }
+
+    .abs p {
+        width: 275px;
+        height: 28px;
+        white-space: nowrap;
+        font-size: 20px;
+    }
+
+    .para6 {
+        width: 518px;
+        height: 566px;
+        padding: 32px;
+        border: 1px solid black;
+        border-radius: 20px;
+        background-color: #ffffff;
+        color: #000000;
+        position: relative;
+    }
+
+    .abc {
+        width: 290px;
+        height: 61px;
+        padding: 16px 24px;
+        background-color: #ffffff;
+        color: #000000;
+        border: 1px solid black;
+        border-radius: 20px;
+        position: absolute;
+        left: 20px;
+        bottom: 70px;
+    }
+
+    .abc p {
+        width: 241px;
+        height: 41px;
+        font-size: 20px;
+        white-space: nowrap;
+    }
+
+    .section3 {
+        width: 1261px;
+        height: 1068px;
+        padding: 128px 50px;
+    }
+
+    .text {
+        width: 896px;
+        height: 60px;
+        margin: 0px 131px 96px;
+        font-size: 48px;
+        color: #000000;
+    }
+
+    .orange {
+        width: 1152px;
+        height: 320px;
+        background-color: #ffc900;
+        color: #000000;
+        border: 1px solid black;
+        border-radius: 150px;
+        padding: 32px;
+        margin: 0px 0px 48px;
+    }
+
+    .orange1 {
+        width: 1086px;
+        height: 255px;
+        background-color: #ffc900;
+        border: 1px solid black;
+        border-radius: 150px;
+        border-top: none;
+        border-bottom: none;
+    }
+
+    .para7 {
+        width: 896px;
+        height: 288px;
+        margin: 0px 182px;
+        padding: 0px 32px;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .text1 {
+        width: 832px;
+        height: 120px;
+        font-size: 48px;
+        color: #000000;
+        text-align: center;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-weight: 450;
+    }
+
+    .text2 {
+        width: 672px;
+        height: 56px;
+        margin: 0px 80px;
+        font-size: 20px;
+        text-align: center;
+        font-weight: 500;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    .text3 {
+        width: 832px;
+        height: 64px;
+        margin-top: 16px;
+        text-align: center;
+        /* padding: 0px 200px; */
+    }
+
+    .btn {
+        width: 195px;
+        height: 64px;
+        color: #ffffff;
+        background-color: #000000;
+        border-radius: 10px;
+        border: none;
+        font-size: 20px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    .section4 {
+        width: 1261px;
+        height: 548px;
+        padding: 160px 32px 80px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 100px;
+    }
+
+    .heading {
+        width: 1009px;
+        height: 172px;
+        font-size: 192px;
+        color: #000000;
+        text-align: center;
+    }
+
+    .paragraph {
+        width: 672px;
+        height: 72px;
+        font-size: 30px;
+        color: #000000;
+        text-align: center;
+
+    }
